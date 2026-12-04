@@ -1,0 +1,49 @@
+﻿=== E:\SCI\deployment\mcu\firmware_can.elf
+E:\SCI\deployment\mcu\firmware_can.elf  :
+section           size        addr
+.isr_vector         64   134217728
+.text             2440   134217792
+.data                0   536870912
+.bss                28   536870912
+.comment            57           0
+.ARM.attributes     50           0
+Total             2639
+
+
+
+   text	   data	    bss	    dec	    hex	filename
+   2504	      0	     28	   2532	    9e4	E:\SCI\deployment\mcu\firmware_can.elf
+
+=== E:\SCI\deployment\mcu\firmware_can_logged.elf
+E:\SCI\deployment\mcu\firmware_can_logged.elf  :
+section            size        addr
+.isr_vector          64   134217728
+.text              2560   134217792
+.data                 0   536870912
+.bss              40996   536870912
+.comment             57           0
+.ARM.attributes      50           0
+Total             43727
+
+
+
+   text	   data	    bss	    dec	    hex	filename
+   2624	      0	  40996	  43620	   aa64	E:\SCI\deployment\mcu\firmware_can_logged.elf
+
+=== E:\SCI\deployment\f103\build\f103_detect.elf
+E:\SCI\deployment\f103\build\f103_detect.elf  :
+section            size        addr
+.isr_vector         304   134217728
+.text              1452   134218032
+.data                 0   536870912
+.bss              40976   536870912
+._stack            4096   536911888
+.ARM.attributes      47           0
+.comment             57           0
+Total             46932
+
+
+
+   text	   data	    bss	    dec	    hex	filename
+   1756	      0	  45072	  46828	   b6ec	E:\SCI\deployment\f103\build\f103_detect.elf
+

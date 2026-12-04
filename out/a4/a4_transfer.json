@@ -1,0 +1,112 @@
+{
+ "protocol": {
+  "benign_split": "50/25/25 by time",
+  "attack_split": "row halves",
+  "prior": "target-local benign train段",
+  "calib": "0.001 quantile on benign calib"
+ },
+ "id_overlap": 22,
+ "sizes": {
+  "n_ids": 27,
+  "n_cal": 127,
+  "n_tr": 3240,
+  "n_te": 3356
+ },
+ "rows": {
+  "CH->CH|source_calib": {
+   "threshold": 0.2831,
+   "F1": 0.99969,
+   "P": 0.999381,
+   "R": 1.0,
+   "FPR": 0.015625,
+   "tp": 3228,
+   "fp": 2,
+   "fn": 0,
+   "tn": 126
+  },
+  "CH->CH|target_calib": {
+   "threshold": 0.2831,
+   "F1": 0.99969,
+   "P": 0.999381,
+   "R": 1.0,
+   "FPR": 0.015625,
+   "tp": 3228,
+   "fp": 2,
+   "fn": 0,
+   "tn": 126
+  },
+  "OT->OT|source_calib": {
+   "threshold": 0.6029,
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0,
+   "FPR": 0.0,
+   "tp": 321,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260
+  },
+  "OT->OT|target_calib": {
+   "threshold": 0.6029,
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0,
+   "FPR": 0.0,
+   "tp": 321,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260
+  },
+  "CH->OT|source_calib": {
+   "threshold": 0.2831,
+   "F1": 0.772643,
+   "P": 0.95,
+   "R": 0.65109,
+   "FPR": 0.04230769,
+   "tp": 209,
+   "fp": 11,
+   "fn": 112,
+   "tn": 249
+  },
+  "CH->OT|target_calib": {
+   "threshold": 0.6274,
+   "F1": 0.779468,
+   "P": 1.0,
+   "R": 0.638629,
+   "FPR": 0.0,
+   "tp": 205,
+   "fp": 0,
+   "fn": 116,
+   "tn": 260
+  },
+  "OT->CH|source_calib": {
+   "threshold": 0.6029,
+   "F1": 0.980559,
+   "P": 0.961859,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 3228,
+   "fp": 128,
+   "fn": 0,
+   "tn": 0
+  },
+  "OT->CH|target_calib": {
+   "threshold": 1.0,
+   "F1": 0.0,
+   "P": 0.0,
+   "R": 0.0,
+   "FPR": 0.0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 3228,
+   "tn": 128
+  }
+ },
+ "target_thresholds": {
+  "ch_self": 0.2831099999999999,
+  "ot_self": 0.6029000000000008,
+  "ch_model_on_ot_calib": 0.6274000000000001,
+  "ot_model_on_ch_calib": 1.0
+ },
+ "elapsed_s": 12.5
+}

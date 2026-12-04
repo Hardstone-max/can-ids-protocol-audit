@@ -1,0 +1,21 @@
+{
+ "tag": "b2_gear",
+ "dataset": "gear_spoof",
+ "start": 0.1122,
+ "dur": 60.0,
+ "rate": "true",
+ "filter": "none",
+ "frames": 129565,
+ "native_fps": 2159.5,
+ "wall_s": 59.998,
+ "achieved_fps": 2159.5,
+ "late_frames": 0,
+ "rx0": 314762,
+ "anom0": 153,
+ "rx1": 443730,
+ "anom1": 5795,
+ "rx_delta": 128968,
+ "anom_delta": 5642,
+ "loss": 597,
+ "fpr": 0.04375
+}

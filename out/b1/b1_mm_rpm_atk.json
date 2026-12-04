@@ -1,0 +1,21 @@
+{
+ "tag": "mm_rpm_atk",
+ "dataset": "rpm_spoof",
+ "start": 0.1592,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "attack",
+ "frames": 13512,
+ "native_fps": 466.8,
+ "wall_s": 28.944,
+ "achieved_fps": 466.8,
+ "late_frames": 0,
+ "rx0": 170530,
+ "anom0": 84793,
+ "rx1": 184013,
+ "anom1": 98276,
+ "rx_delta": 13483,
+ "anom_delta": 13483,
+ "loss": 29,
+ "fpr": 1.0
+}

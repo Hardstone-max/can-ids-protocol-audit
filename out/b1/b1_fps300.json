@@ -1,0 +1,21 @@
+{
+ "tag": "fps300",
+ "dataset": "normal",
+ "start": 0.7,
+ "dur": 5.0,
+ "rate": "fixed",
+ "filter": "none",
+ "frames": 9761,
+ "native_fps": 1953.1,
+ "wall_s": 32.533,
+ "achieved_fps": 300.0,
+ "late_frames": 0,
+ "rx0": 16574,
+ "anom0": 0,
+ "rx1": 26335,
+ "anom1": 0,
+ "rx_delta": 9761,
+ "anom_delta": 0,
+ "loss": 0,
+ "fpr": 0.0
+}

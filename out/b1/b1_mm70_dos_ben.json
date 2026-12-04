@@ -1,0 +1,21 @@
+{
+ "tag": "mm70_dos_ben",
+ "dataset": "dos",
+ "start": 0.466,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "benign",
+ "frames": 35998,
+ "native_fps": 1200.0,
+ "wall_s": 29.997,
+ "achieved_fps": 1200.0,
+ "late_frames": 0,
+ "rx0": 0,
+ "anom0": 0,
+ "rx1": 35838,
+ "anom1": 16466,
+ "rx_delta": 35838,
+ "anom_delta": 16466,
+ "loss": 160,
+ "fpr": 0.45946
+}

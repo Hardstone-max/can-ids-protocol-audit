@@ -1,0 +1,21 @@
+{
+ "tag": "b2_dos_ben",
+ "dataset": "dos",
+ "start": 0.466,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "benign",
+ "frames": 35998,
+ "native_fps": 1200.0,
+ "wall_s": 29.997,
+ "achieved_fps": 1200.0,
+ "late_frames": 0,
+ "rx0": 595382,
+ "anom0": 55452,
+ "rx1": 631189,
+ "anom1": 56440,
+ "rx_delta": 35807,
+ "anom_delta": 988,
+ "loss": 191,
+ "fpr": 0.02759
+}

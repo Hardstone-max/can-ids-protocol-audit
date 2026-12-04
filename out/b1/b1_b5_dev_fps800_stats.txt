@@ -1,0 +1,16 @@
+0.0	STATS rx=120233 anom=2804 lat_last=239 lat_max=374 id=0x000002B0 dlc=8
+1.0	STATS rx=120233 anom=2804 lat_last=239 lat_max=374 id=0x000002B0 dlc=8
+2.0	STATS rx=120716 anom=2804 lat_last=239 lat_max=374 id=0x000002B0 dlc=8
+3.0	STATS rx=121514 anom=2804 lat_last=239 lat_max=374 id=0x000002B0 dlc=8
+4.0	STATS rx=122312 anom=2804 lat_last=248 lat_max=374 id=0x000002C0 dlc=8
+5.0	STATS rx=123110 anom=2804 lat_last=248 lat_max=374 id=0x000002C0 dlc=8
+6.0	STATS rx=123908 anom=2804 lat_last=374 lat_max=374 id=0x00000690 dlc=8
+7.0	STATS rx=124707 anom=2804 lat_last=365 lat_max=374 id=0x000005F0 dlc=8
+8.0	STATS rx=125505 anom=2804 lat_last=167 lat_max=374 id=0x00000130 dlc=8
+9.0	STATS rx=126303 anom=2804 lat_last=248 lat_max=374 id=0x000002C0 dlc=8
+10.0	STATS rx=127101 anom=2804 lat_last=248 lat_max=374 id=0x000002C0 dlc=8
+11.0	STATS rx=127899 anom=2804 lat_last=311 lat_max=374 id=0x00000440 dlc=8
+12.0	STATS rx=128697 anom=2804 lat_last=176 lat_max=374 id=0x00000131 dlc=8
+13.0	STATS rx=129495 anom=2804 lat_last=275 lat_max=374 id=0x00000350 dlc=8
+14.0	STATS rx=129972 anom=2804 lat_last=239 lat_max=374 id=0x000002B0 dlc=8
+15.0	STATS rx=129972 anom=2804 lat_last=239 lat_max=374 id=0x000002B0 dlc=8

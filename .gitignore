@@ -1,0 +1,7 @@
+﻿__pycache__/
+*.pyc
+*.joblib
+*.npy
+*.npz
+*.log
+.DS_Store

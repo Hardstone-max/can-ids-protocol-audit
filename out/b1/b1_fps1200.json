@@ -1,0 +1,21 @@
+{
+ "tag": "fps1200",
+ "dataset": "normal",
+ "start": 0.7,
+ "dur": 5.0,
+ "rate": "fixed",
+ "filter": "none",
+ "frames": 9761,
+ "native_fps": 1953.1,
+ "wall_s": 8.133,
+ "achieved_fps": 1200.1,
+ "late_frames": 0,
+ "rx0": 45452,
+ "anom0": 0,
+ "rx1": 54302,
+ "anom1": 0,
+ "rx_delta": 8850,
+ "anom_delta": 0,
+ "loss": 911,
+ "fpr": 0.0
+}

@@ -1,0 +1,22 @@
+{
+ "ok": true,
+ "profile_ids": 27,
+ "dev_q999": 69.53134155273438,
+ "sum_threshold": 556,
+ "split_time_s": 1479121789.354117,
+ "train_frames": 692210,
+ "header": {
+  "path": "D:\\AutoClaw\\CAN入侵检测SCI论文\\科研工作记录\\第一篇SCI论文投稿前大修和润色_20261107\\v5_supp_20261109\\out\\b1\\build\\byte_rules_dev.h",
+  "sha256": "ca0770ea76ac6cff9722a7530b6e2b8ac3b34bc9ec6ba14bd64a013d3fc08ccd"
+ },
+ "source": {
+  "path": "D:\\AutoClaw\\CAN入侵检测SCI论文\\科研工作记录\\第一篇SCI论文投稿前大修和润色_20261107\\v5_supp_20261109\\out\\b1\\build\\main_can_dev.c",
+  "sha256": "27cde7665b5766ba48f2df8404564ddc1b9a8d45fc15109778b9ee5c6318a698"
+ },
+ "elf": {
+  "path": "D:\\AutoClaw\\CAN入侵检测SCI论文\\科研工作记录\\第一篇SCI论文投稿前大修和润色_20261107\\v5_supp_20261109\\out\\b1\\build\\firmware_can_dev.elf",
+  "size": 9728,
+  "sha256": "dc1dbe9288b4c3b9c307f7762d4dc426bc2fd33b8c39a166322bc6d4241521aa"
+ },
+ "size_line": "text\t   data\t    bss\t    dec\t    hex\tfilename\n   2016\t      0\t  40996\t  43012\t   a804\tD:\\AutoClaw\\CAN���ּ��SCI����\\���й�����¼\\��һƪSCI����Ͷ��ǰ���޺���ɫ_20261107\\v5_supp_20261109\\out\\b1\\build\\firmware_can_dev.elf"
+}

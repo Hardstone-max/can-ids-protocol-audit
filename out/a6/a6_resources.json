@@ -1,0 +1,109 @@
+{
+ "generated": "2026-11-08T21:05:37",
+ "header": {
+  "path": "E:\\SCI\\deployment\\mcu\\byte_rules.h",
+  "file_bytes": 1923,
+  "sha256": "8b4ee4e50c06e6b72ee502700fd205305e990b330726237b2919c23a0bd8d48f",
+  "n_rules": 27,
+  "array_bytes_est": 486,
+  "note": "file_bytes 是头文件文本长度（含注释/空白），不是 ROM 占用"
+ },
+ "builds": [
+  {
+   "elf": "firmware_can.elf",
+   "path": "E:\\SCI\\deployment\\mcu\\firmware_can.elf",
+   "size_total": {
+    "text": 2504,
+    "data": 0,
+    "bss": 28
+   },
+   "sections": {
+    "isr_vector": 64,
+    "text": 2440,
+    "data": 0,
+    "bss": 28
+   },
+   "mtime": "2026-10-20 16:04",
+   "elf_sha256": "679f37a0cc2ef2ef1fb274083418c954e2e26a4413e6eb167d94cd9697e9acb4",
+   "map": "firmware_can.map",
+   "map_sha256": "a9f6e94276c87782ee344263fc131fa333907e6a00a11cd23d6b891347cce2fa"
+  },
+  {
+   "elf": "firmware_can_logged.elf",
+   "path": "E:\\SCI\\deployment\\mcu\\firmware_can_logged.elf",
+   "size_total": {
+    "text": 2624,
+    "data": 0,
+    "bss": 40996
+   },
+   "sections": {
+    "isr_vector": 64,
+    "text": 2560,
+    "data": 0,
+    "bss": 40996
+   },
+   "mtime": "2026-11-05 11:20",
+   "elf_sha256": "bc14f65f67632033603c493b9402d196f5b59164b2b2a078f6279b21992fc221",
+   "map": "firmware_can_logged.map",
+   "map_sha256": "8a350ff8a4033ed6ddd2a62a6eddeba0894e0ce9bcde24bd13263a02b1a2d70d"
+  },
+  {
+   "elf": "f103_detect.elf",
+   "path": "E:\\SCI\\deployment\\f103\\build\\f103_detect.elf",
+   "size_total": {
+    "text": 1756,
+    "data": 0,
+    "bss": 45072
+   },
+   "sections": {
+    "isr_vector": 304,
+    "text": 1452,
+    "data": 0,
+    "bss": 40976,
+    "_stack": 4096
+   },
+   "mtime": "2026-11-05 11:53",
+   "elf_sha256": "f8f3e6379c221007ec48093c5e1d353a8032bffa1214bf0f4b5f6d08c7a16ef8",
+   "map": "f103_detect.map",
+   "map_sha256": "f73560b0dff6a5c5f272c02e1fa74efab95139b0017de198b8bfd181f2700887"
+  }
+ ],
+ "ring": {
+  "bytes_per_entry": 20,
+  "slots": 2048,
+  "bytes": 40960,
+  "note": "逐帧日志环形缓冲：g_log[2048]，每槽 20 B（t_us/ID/DLC/verdict/hit/8B data）"
+ },
+ "table": [
+  {
+   "build": "firmware_can.elf",
+   "mtime": "2026-10-20 16:04",
+   "flash_text": 2504,
+   "code_only": 2440,
+   "vectors": 64,
+   "ram_static": 28,
+   "stack": null,
+   "ring": 0
+  },
+  {
+   "build": "firmware_can_logged.elf",
+   "mtime": "2026-11-05 11:20",
+   "flash_text": 2624,
+   "code_only": 2560,
+   "vectors": 64,
+   "ram_static": 40996,
+   "stack": null,
+   "ring": 40960
+  },
+  {
+   "build": "f103_detect.elf",
+   "mtime": "2026-11-05 11:53",
+   "flash_text": 1756,
+   "code_only": 1452,
+   "vectors": 304,
+   "ram_static": 45072,
+   "stack": 4096,
+   "ring": 40960
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+{
+ "tag": "fps800",
+ "dataset": "normal",
+ "start": 0.7,
+ "dur": 5.0,
+ "rate": "fixed",
+ "filter": "none",
+ "frames": 9761,
+ "native_fps": 1953.1,
+ "wall_s": 12.2,
+ "achieved_fps": 800.1,
+ "late_frames": 0,
+ "rx0": 36088,
+ "anom0": 0,
+ "rx1": 45452,
+ "anom1": 0,
+ "rx_delta": 9364,
+ "anom_delta": 0,
+ "loss": 397,
+ "fpr": 0.0
+}

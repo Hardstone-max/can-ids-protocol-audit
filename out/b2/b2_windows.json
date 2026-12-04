@@ -1,0 +1,38 @@
+{
+ "dos": {
+  "span_s": 2832.7,
+  "best_window_start_s": 1320.0,
+  "best_window_frac": 0.466,
+  "attack_frames_in_window": 27999,
+  "total_frames_in_window": 94860,
+  "attack_share": 0.2952,
+  "windows": 48
+ },
+ "fuzzy": {
+  "span_s": 5487.2,
+  "best_window_start_s": 540.0,
+  "best_window_frac": 0.0984,
+  "attack_frames_in_window": 22185,
+  "total_frames_in_window": 104647,
+  "attack_share": 0.212,
+  "windows": 92
+ },
+ "gear_spoof": {
+  "span_s": 8019.0,
+  "best_window_start_s": 900.0,
+  "best_window_frac": 0.1122,
+  "attack_frames_in_window": 25009,
+  "total_frames_in_window": 129570,
+  "attack_share": 0.193,
+  "windows": 134
+ },
+ "rpm_spoof": {
+  "span_s": 10179.0,
+  "best_window_start_s": 1620.0,
+  "best_window_frac": 0.1592,
+  "attack_frames_in_window": 26907,
+  "total_frames_in_window": 135187,
+  "attack_share": 0.199,
+  "windows": 170
+ }
+}

@@ -1,0 +1,18 @@
+{
+ "t": "2026-11-11 13:00:10",
+ "bus": {
+  "frames": 0,
+  "sample": []
+ },
+ "COM5": {
+  "bytes": 120,
+  "lines": [
+   "STATS rx=0 anom=0 lat_last=0 lat_max=0 id=0x00000000 dlc=0",
+   "STATS rx=0 anom=0 lat_last=0 lat_max=0 id=0x00000000 dlc=0"
+  ]
+ },
+ "COM7": {
+  "bytes": 0,
+  "lines": []
+ }
+}

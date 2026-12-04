@@ -1,0 +1,21 @@
+{
+ "tag": "b1_full_v2",
+ "dataset": "normal",
+ "start": 0.7,
+ "dur": 152.0,
+ "rate": "true",
+ "filter": "none",
+ "frames": 296657,
+ "native_fps": 1952.6,
+ "wall_s": 151.931,
+ "achieved_fps": 1952.6,
+ "late_frames": 1,
+ "rx0": 19452,
+ "anom0": 0,
+ "rx1": 314762,
+ "anom1": 153,
+ "rx_delta": 295310,
+ "anom_delta": 153,
+ "loss": 1347,
+ "fpr": 0.00052
+}

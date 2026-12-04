@@ -1,0 +1,21 @@
+{
+ "tag": "mm_gear_atk",
+ "dataset": "gear_spoof",
+ "start": 0.1122,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "attack",
+ "frames": 12165,
+ "native_fps": 432.2,
+ "wall_s": 28.147,
+ "achieved_fps": 432.2,
+ "late_frames": 0,
+ "rx0": 158386,
+ "anom0": 84793,
+ "rx1": 170530,
+ "anom1": 84793,
+ "rx_delta": 12144,
+ "anom_delta": 0,
+ "loss": 21,
+ "fpr": 0.0
+}

@@ -1,0 +1,21 @@
+{
+ "tag": "b2_dos_atk",
+ "dataset": "dos",
+ "start": 0.466,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "attack",
+ "frames": 16993,
+ "native_fps": 616.1,
+ "wall_s": 27.584,
+ "achieved_fps": 616.1,
+ "late_frames": 0,
+ "rx0": 578414,
+ "anom0": 38484,
+ "rx1": 595382,
+ "anom1": 55452,
+ "rx_delta": 16968,
+ "anom_delta": 16968,
+ "loss": 25,
+ "fpr": 1.0
+}

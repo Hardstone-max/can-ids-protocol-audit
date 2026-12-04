@@ -1,0 +1,21 @@
+{
+ "tag": "rep_normal_85",
+ "dataset": "normal",
+ "start": 0.85,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "none",
+ "frames": 58574,
+ "native_fps": 1952.6,
+ "wall_s": 29.998,
+ "achieved_fps": 1952.6,
+ "late_frames": 0,
+ "rx0": 52043,
+ "anom0": 2804,
+ "rx1": 110472,
+ "anom1": 2804,
+ "rx_delta": 58429,
+ "anom_delta": 0,
+ "loss": 145,
+ "fpr": 0.0
+}

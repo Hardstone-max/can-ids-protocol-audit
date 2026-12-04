@@ -1,0 +1,21 @@
+{
+ "tag": "rep_gear_ben",
+ "dataset": "gear_spoof",
+ "start": 0.1122,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "benign",
+ "frames": 52245,
+ "native_fps": 1741.7,
+ "wall_s": 29.996,
+ "achieved_fps": 1741.7,
+ "late_frames": 0,
+ "rx0": 0,
+ "anom0": 0,
+ "rx1": 52043,
+ "anom1": 2804,
+ "rx_delta": 52043,
+ "anom_delta": 2804,
+ "loss": 202,
+ "fpr": 0.05388
+}

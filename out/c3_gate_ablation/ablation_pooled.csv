@@ -1,0 +1,2 @@
+﻿capture,n_neg,gate_on_neg,rf_pos_among_gate_neg,cascade_fp,n_pos,gate_on_pos,cascade_tp,cascade_fn,cascade_tn,F1,P,R,FPR
+pooled,3253,0,0,0,3224,3219,3219,5,3253,0.999224,1.0,0.998449,0.0

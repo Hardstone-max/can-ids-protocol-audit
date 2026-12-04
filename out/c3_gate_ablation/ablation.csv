@@ -1,0 +1,5 @@
+﻿capture,n_neg,gate_on_neg,rf_pos_among_gate_neg,cascade_fp,n_pos,gate_on_pos,cascade_tp,cascade_fn,cascade_tn
+dos,817,0,0,0,790,790,790,0,817
+fuzzy,869,0,0,0,1157,1157,1157,0,869
+gear,789,0,0,0,651,648,648,3,789
+rpm,778,0,0,0,626,624,624,2,778

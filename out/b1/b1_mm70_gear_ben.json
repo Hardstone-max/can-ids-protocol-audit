@@ -1,0 +1,21 @@
+{
+ "tag": "mm70_gear_ben",
+ "dataset": "gear_spoof",
+ "start": 0.1122,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "benign",
+ "frames": 52245,
+ "native_fps": 1741.7,
+ "wall_s": 29.996,
+ "achieved_fps": 1741.7,
+ "late_frames": 0,
+ "rx0": 35838,
+ "anom0": 16466,
+ "rx1": 87764,
+ "anom1": 43154,
+ "rx_delta": 51926,
+ "anom_delta": 26688,
+ "loss": 319,
+ "fpr": 0.51396
+}

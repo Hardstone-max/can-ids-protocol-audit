@@ -1,0 +1,49 @@
+{
+ "serial": [
+  {
+   "device": "COM1",
+   "desc": "通信端口 (COM1)",
+   "hwid": "ACPI\\PNP0501\\0"
+  },
+  {
+   "device": "COM5",
+   "desc": "USB-SERIAL CH340 (COM5)",
+   "hwid": "USB VID:PID=1A86:7523 SER= LOCATION=1-1"
+  },
+  {
+   "device": "COM6",
+   "desc": "USB 串行设备 (COM6)",
+   "hwid": "USB VID:PID=C251:F001 SER=0001A0000001 LOCATION=1-6:x.0"
+  },
+  {
+   "device": "COM7",
+   "desc": "USB-SERIAL CH340 (COM7)",
+   "hwid": "USB VID:PID=1A86:7523 SER= LOCATION=1-4:x.0"
+  }
+ ],
+ "pcan_configs": [
+  {
+   "interface": "pcan",
+   "channel": "PCAN_USBBUS1",
+   "supports_fd": false,
+   "controller_number": 0,
+   "device_features": 0,
+   "device_id": 255,
+   "device_name": "PCAN-USB",
+   "device_type": 5,
+   "channel_condition": 1
+  }
+ ],
+ "probes": [
+  {
+   "uid": "0001A0000001",
+   "name": "JCK CMSIS-DAP",
+   "info": "CMSIS-DAP by muselab-tech.com JCK CMSIS-DAP"
+  },
+  {
+   "uid": "56004800120000433148534E",
+   "name": "STM32 STLink",
+   "info": "STM32 STLink"
+  }
+ ]
+}

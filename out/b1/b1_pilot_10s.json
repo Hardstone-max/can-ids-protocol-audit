@@ -1,0 +1,21 @@
+{
+ "tag": "pilot_10s",
+ "dataset": "normal",
+ "start": 0.7,
+ "dur": 10.0,
+ "rate": "true",
+ "filter": "none",
+ "frames": 19522,
+ "native_fps": 1952.3,
+ "wall_s": 10.0,
+ "achieved_fps": 1952.3,
+ "late_frames": 0,
+ "rx0": 0,
+ "anom0": 0,
+ "rx1": 16574,
+ "anom1": 0,
+ "rx_delta": 16574,
+ "anom_delta": 0,
+ "loss": 2948,
+ "fpr": 0.0
+}

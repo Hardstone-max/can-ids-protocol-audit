@@ -1,0 +1,181 @@
+{
+ "task": "C4-A4 迁移索引级落盘（任务单4 2026-11-11）",
+ "generated_at": "2026-11-11T21:17:56",
+ "elapsed_s": 7.1,
+ "peak_working_set_mib": 915.8828125,
+ "env": {
+  "python": "3.11.17",
+  "sklearn": "1.9.1",
+  "numpy": "2.4.6",
+  "joblib": "1.6.0",
+  "n_jobs": 1,
+  "machine": "DESKTOP-7NVSOFE"
+ },
+ "protocol": {
+  "benign_split": "50/25/25 by time (a4 同)",
+  "attack_split": "row halves",
+  "prior": "target-local benign train 段",
+  "calib": "1e-3 quantile on benign calib"
+ },
+ "id_overlap": 22,
+ "sizes": {
+  "ch": {
+   "n_ids": 27,
+   "n_tr": 3240,
+   "n_cal": 127,
+   "n_te": 3356
+  },
+  "ot": {
+   "n_ids": 45,
+   "n_tr": 839,
+   "n_cal": 261,
+   "n_te": 581
+  }
+ },
+ "thresholds": {
+  "ch_source_target": 0.2831099999999999,
+  "ot_source_target": 0.6029000000000008,
+  "ch_model_on_ot_calib": 0.6274000000000001,
+  "ot_model_on_ch_calib": 1.0
+ },
+ "prior": {
+  "ch": {
+   "ids": 27,
+   "nom_sha256": "e0aa32a309b7ff159a1bcc21d06ca389b4b9f3c67ca1be299c1e6631cb2a0d39",
+   "pmt_sha256": "6126151131c851bf2d17b352e7fc70bca58bbe8e2fb5c43341464f9bb542321a"
+  },
+  "ot": {
+   "ids": 45,
+   "nom_sha256": "4958d805b49dbd6721f4ade62e3a4f32f8369649bfb282d8d05bc9220a925dbc",
+   "pmt_sha256": "25a2eb1ed890f58f7d89afab8a7ab2e6a9c2d3c9a5d8e8502ae0ffef0c5a85c5"
+  },
+  "method": "nom: json.dumps(sorted {id: median}); pmt: sort_index().to_csv(%.17g)"
+ },
+ "rows": {
+  "CH->CH|source_calib": {
+   "threshold": 0.2831,
+   "F1": 0.99969,
+   "P": 0.999381,
+   "R": 1.0,
+   "FPR": 0.015625,
+   "tp": 3228,
+   "fp": 2,
+   "fn": 0,
+   "tn": 126
+  },
+  "CH->CH|target_calib": {
+   "threshold": 0.2831,
+   "F1": 0.99969,
+   "P": 0.999381,
+   "R": 1.0,
+   "FPR": 0.015625,
+   "tp": 3228,
+   "fp": 2,
+   "fn": 0,
+   "tn": 126
+  },
+  "OT->OT|source_calib": {
+   "threshold": 0.6029,
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0,
+   "FPR": 0.0,
+   "tp": 321,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260
+  },
+  "OT->OT|target_calib": {
+   "threshold": 0.6029,
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0,
+   "FPR": 0.0,
+   "tp": 321,
+   "fp": 0,
+   "fn": 0,
+   "tn": 260
+  },
+  "CH->OT|source_calib": {
+   "threshold": 0.2831,
+   "F1": 0.772643,
+   "P": 0.95,
+   "R": 0.65109,
+   "FPR": 0.04230769,
+   "tp": 209,
+   "fp": 11,
+   "fn": 112,
+   "tn": 249
+  },
+  "CH->OT|target_calib": {
+   "threshold": 0.6274,
+   "F1": 0.779468,
+   "P": 1.0,
+   "R": 0.638629,
+   "FPR": 0.0,
+   "tp": 205,
+   "fp": 0,
+   "fn": 116,
+   "tn": 260
+  },
+  "OT->CH|source_calib": {
+   "threshold": 0.6029,
+   "F1": 0.980559,
+   "P": 0.961859,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 3228,
+   "fp": 128,
+   "fn": 0,
+   "tn": 0
+  },
+  "OT->CH|target_calib": {
+   "threshold": 1.0,
+   "F1": 0.0,
+   "P": 0.0,
+   "R": 0.0,
+   "FPR": 0.0,
+   "tp": 0,
+   "fp": 0,
+   "fn": 3228,
+   "tn": 128
+  }
+ },
+ "acceptance": {
+  "ch_ot_target": {
+   "threshold": 0.6274,
+   "F1": 0.779468,
+   "P": 1.0,
+   "R": 0.638629,
+   "FPR": 0.0,
+   "tp": 205,
+   "fp": 0,
+   "fn": 116,
+   "tn": 260
+  },
+  "expected": {
+   "threshold": 0.6274,
+   "F1": 0.779468,
+   "tp": 205,
+   "fp": 0,
+   "fn": 116,
+   "tn": 260
+  },
+  "passed": true
+ },
+ "compare_vs_a4_json": {
+  "CH->CH|source_calib": "EXACT",
+  "CH->CH|target_calib": "EXACT",
+  "OT->OT|source_calib": "EXACT",
+  "OT->OT|target_calib": "EXACT",
+  "CH->OT|source_calib": "EXACT",
+  "CH->OT|target_calib": "EXACT",
+  "OT->CH|source_calib": "EXACT",
+  "OT->CH|target_calib": "EXACT"
+ },
+ "files": {
+  "scores_npz": "03aa537b2730e25a6d1d6e3c6e126db747e9dba58f85fdb74e06597492eb5c76",
+  "rf_ch_joblib": "d9788d5aca2fbf0dce85ecf3d050807bd75fd160a3e3519b0957e50c6f5655dc",
+  "rf_ot_joblib": "9d1eadb9559512985c23d79a3d8ad67680a2f3200f5a2177e596f67cbff2c973"
+ }
+}

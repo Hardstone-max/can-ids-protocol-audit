@@ -1,0 +1,21 @@
+{
+ "tag": "b5_dev_fps1952",
+ "dataset": "normal",
+ "start": 0.85,
+ "dur": 5.0,
+ "rate": "fixed",
+ "filter": "none",
+ "frames": 9761,
+ "native_fps": 1952.4,
+ "wall_s": 5.0,
+ "achieved_fps": 1952.2,
+ "late_frames": 0,
+ "rx0": 139698,
+ "anom0": 2804,
+ "rx1": 149415,
+ "anom1": 2804,
+ "rx_delta": 9717,
+ "anom_delta": 0,
+ "loss": 44,
+ "fpr": 0.0
+}

@@ -1,0 +1,86 @@
+[
+ {
+  "lib": "CH",
+  "cap": "dos",
+  "T": 2833,
+  "nonempty": 2811,
+  "empty": 22,
+  "any_attack": 1677,
+  "maj_attack": 1088,
+  "benign": 1134,
+  "atk_span_s": 2274.3,
+  "cap_span_s": 2832.7
+ },
+ {
+  "lib": "CH",
+  "cap": "fuzzy",
+  "T": 5488,
+  "nonempty": 2950,
+  "empty": 2538,
+  "any_attack": 1856,
+  "maj_attack": 36,
+  "benign": 1094,
+  "atk_span_s": 2454.6,
+  "cap_span_s": 5487.2
+ },
+ {
+  "lib": "CH",
+  "cap": "gear_spoof",
+  "T": 8020,
+  "nonempty": 2433,
+  "empty": 5587,
+  "any_attack": 1337,
+  "maj_attack": 0,
+  "benign": 1096,
+  "atk_span_s": 1935.4,
+  "cap_span_s": 8019.0
+ },
+ {
+  "lib": "CH",
+  "cap": "rpm_spoof",
+  "T": 10180,
+  "nonempty": 2436,
+  "empty": 7744,
+  "any_attack": 1340,
+  "maj_attack": 0,
+  "benign": 1096,
+  "atk_span_s": 1939.9,
+  "cap_span_s": 10179.0
+ },
+ {
+  "lib": "OT",
+  "cap": "dos",
+  "T": 307,
+  "nonempty": 307,
+  "empty": 0,
+  "any_attack": 307,
+  "maj_attack": 298,
+  "benign": 0,
+  "atk_span_s": 306.3,
+  "cap_span_s": 306.3
+ },
+ {
+  "lib": "OT",
+  "cap": "fuzzy",
+  "T": 348,
+  "nonempty": 348,
+  "empty": 0,
+  "any_attack": 98,
+  "maj_attack": 98,
+  "benign": 250,
+  "atk_span_s": 97.3,
+  "cap_span_s": 347.3
+ },
+ {
+  "lib": "OT",
+  "cap": "impersonation",
+  "T": 483,
+  "nonempty": 483,
+  "empty": 0,
+  "any_attack": 233,
+  "maj_attack": 233,
+  "benign": 250,
+  "atk_span_s": 232.6,
+  "cap_span_s": 482.6
+ }
+]

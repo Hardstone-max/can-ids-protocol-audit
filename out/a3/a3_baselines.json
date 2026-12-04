@@ -1,0 +1,285 @@
+{
+ "ch_test": [
+  {
+   "featset": "full",
+   "n": 6477,
+   "pos": 3224,
+   "coverage": 0.9984491315136477,
+   "invocation": 0.4969893469198703,
+   "F1": 0.993496,
+   "P": 0.99196,
+   "R": 0.995037,
+   "FPR": 0.00799262,
+   "tp": 3208,
+   "fp": 26,
+   "fn": 16,
+   "tn": 3227
+  },
+  {
+   "featset": "timing",
+   "n": 6477,
+   "pos": 3224,
+   "coverage": 0.9984491315136477,
+   "invocation": 0.4969893469198703,
+   "F1": 0.989821,
+   "P": 0.984356,
+   "R": 0.995347,
+   "FPR": 0.01567784,
+   "tp": 3209,
+   "fp": 51,
+   "fn": 15,
+   "tn": 3202
+  },
+  {
+   "featset": "payload",
+   "n": 6477,
+   "pos": 3224,
+   "coverage": 0.9984491315136477,
+   "invocation": 0.4969893469198703,
+   "F1": 0.874215,
+   "P": 0.794872,
+   "R": 0.971154,
+   "FPR": 0.24838611,
+   "tp": 3131,
+   "fp": 808,
+   "fn": 93,
+   "tn": 2445
+  },
+  {
+   "featset": "no_prior",
+   "n": 6477,
+   "pos": 3224,
+   "coverage": 0.9984491315136477,
+   "invocation": 0.4969893469198703,
+   "F1": 0.988311,
+   "P": 0.980171,
+   "R": 0.996588,
+   "FPR": 0.01998156,
+   "tp": 3213,
+   "fp": 65,
+   "fn": 11,
+   "tn": 3188
+  },
+  {
+   "featset": "full_negA_only_rf",
+   "n": 6477,
+   "pos": 3224,
+   "coverage": 0.9984491315136477,
+   "invocation": 0.4969893469198703,
+   "F1": 0.664674,
+   "P": 0.497761,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 3224,
+   "fp": 3253,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "full_negA_only_gated",
+   "n": 6477,
+   "pos": 3224,
+   "coverage": 0.9984491315136477,
+   "invocation": 0.4969893469198703,
+   "F1": 0.999224,
+   "P": 1.0,
+   "R": 0.998449,
+   "FPR": 0.0,
+   "tp": 3219,
+   "fp": 0,
+   "fn": 5,
+   "tn": 3253
+  }
+ ],
+ "benign_B": [
+  {
+   "featset": "full",
+   "n": 254,
+   "fp": 0,
+   "fpr": 0.0,
+   "gate_rate": 0.0
+  },
+  {
+   "featset": "timing",
+   "n": 254,
+   "fp": 0,
+   "fpr": 0.0,
+   "gate_rate": 0.0
+  },
+  {
+   "featset": "payload",
+   "n": 254,
+   "fp": 0,
+   "fpr": 0.0,
+   "gate_rate": 0.0
+  },
+  {
+   "featset": "no_prior",
+   "n": 254,
+   "fp": 2,
+   "fpr": 0.007874015748031496,
+   "gate_rate": 0.0
+  },
+  {
+   "featset": "full_negA_only_rf",
+   "n": 254,
+   "fp": 0,
+   "fpr": 0.0,
+   "gate_rate": 0.0
+  },
+  {
+   "featset": "full_negA_only_gated",
+   "n": 254,
+   "fp": 0,
+   "fpr": 0.0,
+   "gate_rate": 0.0
+  }
+ ],
+ "ot_cross": [
+  {
+   "featset": "full",
+   "capture": "ot_dos",
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0,
+   "FPR": null,
+   "tp": 307,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "full",
+   "capture": "ot_fuzzy",
+   "F1": 0.439462,
+   "P": 0.281609,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 98,
+   "fp": 250,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "full",
+   "capture": "ot_imp",
+   "F1": 0.650838,
+   "P": 0.482402,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 233,
+   "fp": 250,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "timing",
+   "capture": "ot_dos",
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0,
+   "FPR": null,
+   "tp": 307,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "timing",
+   "capture": "ot_fuzzy",
+   "F1": 0.439462,
+   "P": 0.281609,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 98,
+   "fp": 250,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "timing",
+   "capture": "ot_imp",
+   "F1": 0.650838,
+   "P": 0.482402,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 233,
+   "fp": 250,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "payload",
+   "capture": "ot_dos",
+   "F1": 1.0,
+   "P": 1.0,
+   "R": 1.0,
+   "FPR": null,
+   "tp": 307,
+   "fp": 0,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "payload",
+   "capture": "ot_fuzzy",
+   "F1": 0.439462,
+   "P": 0.281609,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 98,
+   "fp": 250,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "payload",
+   "capture": "ot_imp",
+   "F1": 0.650838,
+   "P": 0.482402,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 233,
+   "fp": 250,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "no_prior",
+   "capture": "ot_dos",
+   "F1": 0.998369,
+   "P": 1.0,
+   "R": 0.996743,
+   "FPR": null,
+   "tp": 306,
+   "fp": 0,
+   "fn": 1,
+   "tn": 0
+  },
+  {
+   "featset": "no_prior",
+   "capture": "ot_fuzzy",
+   "F1": 0.439462,
+   "P": 0.281609,
+   "R": 1.0,
+   "FPR": 1.0,
+   "tp": 98,
+   "fp": 250,
+   "fn": 0,
+   "tn": 0
+  },
+  {
+   "featset": "no_prior",
+   "capture": "ot_imp",
+   "F1": 0.64194,
+   "P": 0.480769,
+   "R": 0.965665,
+   "FPR": 0.972,
+   "tp": 225,
+   "fp": 243,
+   "fn": 8,
+   "tn": 7
+  }
+ ],
+ "elapsed_s": 40.1
+}

@@ -1,0 +1,21 @@
+{
+ "tag": "mm_rpm_ben",
+ "dataset": "rpm_spoof",
+ "start": 0.1592,
+ "dur": 30.0,
+ "rate": "true",
+ "filter": "benign",
+ "frames": 53813,
+ "native_fps": 1793.8,
+ "wall_s": 29.999,
+ "achieved_fps": 1793.8,
+ "late_frames": 0,
+ "rx0": 87893,
+ "anom0": 43208,
+ "rx1": 141443,
+ "anom1": 67850,
+ "rx_delta": 53550,
+ "anom_delta": 24642,
+ "loss": 263,
+ "fpr": 0.46017
+}

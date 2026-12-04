@@ -1,0 +1,9 @@
+﻿corpus,protocol,fold,F1,P,R,FPR,test_pos,test_neg,dropped_intervals,affected_buckets_train,affected_buckets_test,total_buckets_train,total_buckets_test,blocks
+CH,unpurged,A,1.0,1.0,1.0,0.0,3195,5855,0,0,0,9106,9050,15
+CH,unpurged,B,1.0,1.0,1.0,0.0,3152,5954,0,0,0,9050,9106,15
+CH,purged,A,0.9998,0.9997,1.0,0.00017,3195,5855,126216,5207,4973,9106,9050,15
+CH,purged,B,1.0,1.0,1.0,0.0,3152,5954,126216,4973,5207,9050,9106,15
+OTIDS,unpurged,A,0.9957,1.0,0.9915,0.0,354,1822,0,0,0,2086,2176,29
+OTIDS,unpurged,B,0.9966,1.0,0.9931,0.0,291,1795,0,0,0,2176,2086,29
+OTIDS,purged,A,0.9986,0.9972,1.0,0.00055,354,1822,1496,1308,1308,2086,2176,29
+OTIDS,purged,B,1.0,1.0,1.0,0.0,291,1795,1496,1308,1308,2176,2086,29

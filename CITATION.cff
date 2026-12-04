@@ -1,0 +1,23 @@
+﻿cff-version: 1.2.0
+message: "If you use this code, please cite the manuscript and the archived release."
+title: "Evaluation code and archived scores for a protocol-resolved audit of benign-derived CAN intrusion detection"
+type: software
+authors:
+  - family-names: "Lv"
+    given-names: "Hao"
+    affiliation: "School of Computer Science, Xi'an Petroleum University, Xi'an, China"
+version: "1.0"
+date-released: "2026-12-04"
+license: MIT
+repository-code: "https://github.com/<account>/can-ids-protocol-audit"
+abstract: >-
+  Evaluation scripts and archived result files supporting a protocol-resolved audit of
+  benign-derived priors for CAN intrusion detection: intact-stream gate/RF comparison,
+  source- and target-calibrated transfer, leave-one-capture-out ROAD folds, and
+  physical-bus replay diagnostics.
+keywords:
+  - CAN bus
+  - intrusion detection
+  - evaluation protocol
+  - benign-derived priors
+  - reproducibility
